@@ -1,1 +1,13 @@
-{"kod": 2, "ad": "1.1", "dosya": "upload-3e8a5f648efdb027.apk", "sha256": "5fee88c293a2250369002851ca4b2361747228e9ac68b20a52b17983078428af", "boyut": 995191, "yenilik": ["Uygulama içinden güncelleme"]}
+{
+ "kod": 3,
+ "ad": "1.2",
+ "dosya": "Seviye-1.2.apk",
+ "sha256": "e9243da6df36a031cf8ba824ff54855cf2edb605ffa3345869bcc8ebd05dea4d",
+ "boyut": 1073144,
+ "yenilik": [
+  "Bacak gününün sonunda eğimli yürüyüş: süresini telefon sayar, hız, eğim ve puanı değiştirilebilir",
+  "Günün, haftanın ve ayın özeti: toplam, ortalama ve ne kadar geliştiğin",
+  "Özeti kopyala: yalnız o dönem ya da bütün toplam",
+  "Ödüllerde Satın al düğmesi"
+ ]
+}
