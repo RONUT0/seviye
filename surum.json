@@ -1,13 +1,15 @@
 {
- "kod": 3,
- "ad": "1.2",
- "dosya": "Seviye-1.2.apk",
- "sha256": "e9243da6df36a031cf8ba824ff54855cf2edb605ffa3345869bcc8ebd05dea4d",
- "boyut": 1073144,
+ "kod": 4,
+ "ad": "1.3",
+ "dosya": "Seviye-1.3.apk",
+ "sha256": "1977008d5849a4780150944e923b6fe8d5aea57c89e1e6dcd9f1479dd1646e98",
+ "boyut": 1114290,
  "yenilik": [
-  "Bacak gününün sonunda eğimli yürüyüş: süresini telefon sayar, hız, eğim ve puanı değiştirilebilir",
-  "Günün, haftanın ve ayın özeti: toplam, ortalama ve ne kadar geliştiğin",
-  "Özeti kopyala: yalnız o dönem ya da bütün toplam",
-  "Ödüllerde Satın al düğmesi"
+  "Hareketli Wrapped: her kartın kendi sahnesi ve gerçek sayılarla grafiği var",
+  "Kanal ve İtem Diyarı raporları",
+  "240 sert söz, duruma göre: bildiğine Klişe de, bir daha gelmez",
+  "7 yeni bildirim, hepsi ayrı açılıp kapanır",
+  "Haftalık görev, geçen haftaki sen ve paylaşmalık rekor anı",
+  "Ana ekran ve son puanlar kısaldı, detay dokununca"
  ]
 }
